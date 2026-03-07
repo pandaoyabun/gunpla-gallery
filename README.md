@@ -1,7 +1,7 @@
 # おやぶん's Gunpla High-Resolution Gallery
 
 おやぶんが制作したガンプラの高解像度写真アーカイブです。
-アメブロ（https://ameblo.jp/yuki9902/）に掲載している作品を中心に、無圧縮のオリジナルデータを公開しています。
+[アメブロ（https://ameblo.jp/yuki9902/）](https://ameblo.jp/yuki9902/)に掲載している作品を中心に、無圧縮のオリジナルデータを公開しています。
 
 ## 掲載作品
 - **MG 1/100 νガンダム Ver.Ka 部分塗装
